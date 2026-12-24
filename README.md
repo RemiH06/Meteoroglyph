@@ -20,7 +20,7 @@
 
 ### General Description
 
-**meteoroglyph** is a personal weather + outfit assistant for the Nothing Phone 3a. It reads your calendar and current weather to recommend what to wear each day, when to take an umbrella, and whether to use public transit or call an Uber. All rendered in a custom dot-matrix aesthetic built on top of [metro_theme](https://remih06.github.io/iroFactory/metro/metro_theme_demo.html) and Nothing's Ndot-57 typeface.
+**meteoroglyph** is a personal weather + outfit assistant for the Nothing Phone 3a. It reads your calendar and current weather to recommend what to wear each day, when to take an umbrella, and whether to use public transit or call an Uber. All rendered in a custom dot-matrix aesthetic built on top of [metro_theme](https://irofactory.remlam.dev/metro/) and Nothing's Ndot-57 typeface.
 
 Designed exclusively for the **Nothing Phone 3a** for it integrates with the Glyph SDK to run fluid simulations and weather patterns on the physical LED arcs.
 
