@@ -1,4 +1,4 @@
-![Made with Kotlin](https://forthebadge.com/images/badges/made-with-java.svg)
+![Made with Kotlin](https://raw.githubusercontent.com/RemiH06/ReadMyWidgets/main/badges/made-with-java.svg)
 ![Built with Love](http://ForTheBadge.com/images/badges/built-with-love.svg)
 
 ```
